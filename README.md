@@ -3,8 +3,8 @@
 Custom [OpenCode](https://opencode.ai) agents that finish a task as soon as possible: one orchestrator and the workers
 it delegates to.
 
-The only check is that the program compiles, or starts without crashing. There are no unit tests, audits or screenshots.
-You get a list of manual tests to run, in order of priority.
+The only check is that the program compiles, or starts without crashing. There are no unit tests or audits. You see
+screenshots of visible results in the chat, then get a list of manual tests to run, in order of priority.
 
 This is the fast version of [opencode-agents](https://github.com/IamSwan/opencode-agents), with the same models for the
 same work. Use that one when you want tests and an audit.
